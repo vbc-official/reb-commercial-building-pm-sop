@@ -1,0 +1,17 @@
+{
+  "name": "reb-commercial-building-pm-sop",
+  "displayName": "Quy trình quản lý vận hành tòa nhà văn phòng và chung cư thương mại",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/reb-commercial-building-pm-sop",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quy trình quản lý vận hành tòa nhà văn phòng và chung cư thương mại - bộ quy trình chuẩn (SOP) quản lý vận hành tòa nhà văn phòng hạng A/B/C và chung cư | AI Skill BĐS & Đấu thầu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill reb-commercial-building-pm-sop cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho reb-commercial-building-pm-sop"
+  ]
+}
